@@ -11,7 +11,7 @@ import AppShell from './components/app/AppShell'
 import ErrorAlert from './components/common/ErrorAlert'
 import { PortalProvider } from './contexts/PortalContext'
 import { WebSocketProvider } from './contexts/WebSocketContext'
-import Routes from './routes/Routes'
+import AppRoutes from './routes/AppRoutes'
 import store from './store'
 import { cssVariablesResolver, themeOverride } from './theme/theme'
 
@@ -32,7 +32,7 @@ function App() {
             <PortalProvider>
               <AppShell>
                 <ErrorBoundary FallbackComponent={ErrorAlert}>
-                  <Routes />
+                  <AppRoutes />
                 </ErrorBoundary>
               </AppShell>
             </PortalProvider>
